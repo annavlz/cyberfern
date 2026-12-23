@@ -23,7 +23,7 @@
   .brand { font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif; font-size:.85rem;
     letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 2rem; }
   .brand a { color:inherit; text-decoration:none; }
-  h1 { font-size:2rem; line-height:1.25; margin:0 0 2rem; }
+  h1 { font-size:2rem; line-height:1.25; margin:0 0 .5rem; }
   .entries { list-style:none; margin:0; padding:0; }
   .entries li { border-top:1px solid var(--rule); }
   .entries li:last-child { border-bottom:1px solid var(--rule); }
@@ -34,7 +34,7 @@
   .entries time { display:block; font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif;
     font-size:.85rem; color:var(--muted); }
   .rss { font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif; font-size:.85rem;
-    margin:2rem 0 0; }
+    margin:0 0 2rem; }
   .rss a { color:var(--muted); }
 </style>
 </head>
@@ -42,6 +42,7 @@
 <main>
 <p class="brand"><a href="../index.html">CyberFern</a></p>
 <h1>Blog</h1>
+<p class="rss"><a href="feed.xml">RSS feed</a></p>
 <!-- Newest first: add new entries at the top of this list. -->
 <ul class="entries">
   <li>
@@ -52,7 +53,6 @@
     </a>
   </li>
 </ul>
-<p class="rss"><a href="feed.xml">RSS feed</a></p>
 </main>
 </body>
 </html>
