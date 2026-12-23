@@ -34,8 +34,20 @@
   .entries time { display:block; font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif;
     font-size:.85rem; color:var(--muted); }
   .rss { font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif; font-size:.85rem;
-    margin:0 0 2rem; }
+    margin:0 0 1.25rem; }
   .rss a { color:var(--muted); }
+  .subscribe { font-family: Avenir, Montserrat, Corbel, "URW Gothic", sans-serif; font-size:.9rem;
+    margin:0 0 2rem; }
+  .subscribe label { display:block; color:var(--muted); margin:0 0 .4rem; }
+  .subscribe-row { display:flex; flex-wrap:wrap; gap:.5rem; }
+  .subscribe input { flex:1 1 14rem; min-width:0; font:inherit; color:var(--fg); background:var(--bg);
+    border:1px solid var(--rule); border-radius:999px; padding:.45rem .9rem; }
+  .subscribe input:focus { outline:2px solid var(--accent); outline-offset:1px; border-color:var(--accent); }
+  .subscribe button { font:inherit; color:var(--bg); background:var(--accent); border:1px solid var(--accent);
+    border-radius:999px; padding:.45rem 1.1rem; cursor:pointer; }
+  .subscribe button:hover { opacity:.85; }
+  .subscribe .powered { margin:.4rem 0 0; font-size:.75rem; color:var(--muted); }
+  .subscribe .powered a { color:inherit; }
 </style>
 </head>
 <body>
@@ -43,6 +55,14 @@
 <p class="brand"><a href="../index.html">CyberFern</a></p>
 <h1>Blog</h1>
 <p class="rss"><a href="feed.xml">RSS feed</a></p>
+<form class="subscribe" action="https://api.follow.it/subscription-form/dFQyRmJUdG9BbUFNTTFtZWFjY080YmpPamQ3TklYMlE3cDI1VW1FOC9MNWllZ3Z1MEFud1ErTm5DM3FxdlhlanZxSWU0czZKaURKZDlCdEZvczUzWFBNNkowRjlqMkgyNzRhWU5McjNQMnpPLzRyb1dIMld1Zlk3L3pGM3ppNUR8VUNUK0JCQkx3YW82VmJtU1RqVlJLbUs3amlMZWpCODEvYldGS25qVlZwND0=/8" method="post">
+  <label for="subscribe-email">Get new posts by email</label>
+  <div class="subscribe-row">
+    <input id="subscribe-email" type="email" name="email" required placeholder="Your email" spellcheck="false">
+    <button type="submit">Subscribe</button>
+  </div>
+  <p class="powered">Powered by <a href="https://follow.it">follow.it</a></p>
+</form>
 <!-- Newest first: add new entries at the top of this list. -->
 <ul class="entries">
   <li>
