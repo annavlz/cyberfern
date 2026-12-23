@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Anna Lezhikova – Blog</title>
+  <link>https://cyberfern.com/blog/</link>
+  <atom:link href="https://cyberfern.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Essays by Anna Lezhikova.</description>
+  <language>en</language>
+  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +1300</lastBuildDate>
+
+  <!-- Newest first: add new items at the top, and update lastBuildDate above. -->
+  <item>
+    <title>Instagram: Reality or Filter?</title>
+    <link>https://cyberfern.com/blog/instagram-reality-or-filter/</link>
+    <guid>https://cyberfern.com/blog/instagram-reality-or-filter/</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +1300</pubDate>
+    <description>What happens to a room once we start seeing it in portrait mode.</description>
+  </item>
+</channel>
+</rss>
